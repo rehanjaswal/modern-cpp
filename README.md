@@ -5,7 +5,7 @@ g++-16 -std=c++26 -Wall -Wextra -Wpedantic 01_hello.cpp -o build/01_hello
 ./build/01_hello
 ```
 
-Add `-g` only when you need the debugger (on macOS it also creates a `.dSYM` debug-info folder in `build/`, which git ignores).
+i should add `-g` only when i need the debugger (on macOS it also creates a `.dSYM` debug-info folder in `build/`, which git ignores).
 
 ## Hunting memory bugs (clang sanitizers)
 
