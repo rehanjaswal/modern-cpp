@@ -1,9 +1,4 @@
 # modern-cpp
-
-One file per Mike Shah video: `NN_topic.cpp`. A video with several files gets its own folder, built with `folder/*.cpp`.
-
-## Build and run
-
 ```bash
 mkdir -p build
 g++-16 -std=c++26 -Wall -Wextra -Wpedantic 01_hello.cpp -o build/01_hello
